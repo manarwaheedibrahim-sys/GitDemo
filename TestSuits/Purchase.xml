@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite   parallel="tests"   name="Suite">  <!--parallel attribute is used to run tests in parallel بيرن كله معا بعض -->
+
+    <groups>
+        <run>
+            <include name="purchase"/>
+        </run>
+    </groups>
+    <test thread-count="5" name="submit Order Test"> <!-- test tag is used to define a test case -->
+        <classes>
+            <class name="manaracdemy.Test.Tests.BaseStandTest2">
+               <!-- <methods>-->
+               <!--     <include name="submitOrder"/>-->
+              <!--  </methods>-->
+            </class>
+        </classes>
+    </test>
+
+    <test thread-count="5" name="Error Validation Test">
+        <classes>
+
+            <class name="manaracdemy.Test.Tests.ErrorValidation">
+               <!-- <methods>
+                    <include name="LoginErrorValidation"/>
+                    <include name="productErrorValidation"/>
+                </methods>-->
+            </class>
+
+           <!-- <class name="manaracdemy.TestComponents.BaseTest">
+           <methods>
+               <include name="BaseTest"/>
+            </methods>
+            </class> -->
+
+        </classes>
+    </test>
+</suite>
